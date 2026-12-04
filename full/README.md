@@ -1,7 +1,8 @@
 # project
 
-## Status
-idea
+## Focus
+Objective: <what this iteration should achieve> · YYYY-MM-DD
+- <item> · <stage>
 
 ## MVP
 Done when:
@@ -27,6 +28,9 @@ project/
 │   │   ├── security.md        # Security requirements
 │   │   └── interfaces.md      # External interfaces
 │   ├── decisions/             # Architecture decision records
+│   ├── experiments/           # Evaluation experiments (EXP-)
+│   ├── findings.md            # Conclusions from evidence (F-)
+│   ├── improvements.md        # Prioritized changes (IMP-)
 │   ├── specs/                 # Feature specifications
 │   └── plans/                 # Active implementation plans
 ├── skills/                    # Reusable engineering instructions

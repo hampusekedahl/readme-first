@@ -9,12 +9,13 @@ Write and validate requirements using EARS (Easy Approach to Requirements Syntax
 ## Format
 Table per file:
 
-| ID | Requirement |
-|----|-------------|
-| FR-001 | The system shall allow authenticated users to create projects. |
+| ID | Requirement | Traces |
+|----|-------------|--------|
+| FR-001 | The system shall allow authenticated users to create projects. | CAP-002 |
 
 - IDs: `FR-`, `NFR-`, `SEC-`, `IF-` + 3 digits. Next free number. Never reuse or renumber.
 - Removed requirement → keep the row, write `~~text~~ (removed)`.
+- Traces: the `CAP-` (or `N-`) it serves. Leave empty if the project has neither.
 
 ## EARS patterns
 | Pattern | Template | Example |

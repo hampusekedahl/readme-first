@@ -1,7 +1,8 @@
 # project
 
-## Status
-idea
+## Focus
+Objective: <what this iteration should achieve> · YYYY-MM-DD
+- <item> · <stage>
 
 ## MVP
 Done when:
@@ -25,3 +26,5 @@ project/
 ├── scripts/               # Development and validation tooling
 └── .github/               # CI/CD and automated enforcement
 ```
+
+Add other docs (`needs.md`, `experiments/`, `findings.md`, ...) on first real use. See `skills/method.md`.
